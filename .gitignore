@@ -19,6 +19,7 @@
 # misc
 .DS_Store
 .github
+note.md
 *.pem
 
 # debug

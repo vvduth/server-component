@@ -12,6 +12,7 @@ export default function ClientDemo({ children }) {
       <p>
         Will be rendered on the client <strong>AND</strong> the server.
       </p>
+    
       {children}
     </div>
   );
